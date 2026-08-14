@@ -1,7 +1,21 @@
-# InkNote — Kalem destekli Android tablet not uygulaması
+<p align="center">
+  <img src="assets/logo.png" alt="Fenris logo" width="180">
+</p>
+
+<h1 align="center">Fenris</h1>
+<p align="center"><b>Kalem destekli Android tablet not uygulaması</b></p>
 
 Sonsuz tuval, basınca duyarlı kalem türleri, tam RGB renk seçici, PDF üzerine
 yazma ve iç içe dosya yapısı olan bir not alma uygulaması.
+
+## Ekran Görüntüleri
+
+<p align="center">
+  <img src="assets/ekran-dosya-yapisi.jpg" alt="Dosya yapısı" width="220">
+  <img src="assets/ekran-pdf-uzerine-yazma.jpg" alt="PDF üzerine yazma" width="220">
+  <img src="assets/ekran-arac-cubugu.jpg" alt="Araç çubuğu" width="220">
+  <img src="assets/ekran-el-yazisi-tanima.jpg" alt="El yazısını metne çevirme" width="220">
+</p>
 
 ## Kurulum
 
